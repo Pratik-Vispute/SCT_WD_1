@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Yoga Club</title>
+
+    <!-- Remix Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav__logo">
+        <a href="#home">
+          <img src="assets/logo-white.png" alt="logo" />
+        </a>
+      </div>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#contact">CONTACT US</a></li>
+      </ul>
+
+      <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-4-line"></i>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="home">
+      <div class="header__image">
+        <img src="assets/header.png" alt="yoga" />
+      </div>
+
+      <div class="header__content">
+        <h2>JOIN OUR CLUB</h2>
+        <h1>Yoga For Your Healthy Life</h1>
+        <p>
+          Improve flexibility, reduce stress and live a healthier life with our
+          guided yoga sessions.
+        </p>
+
+        <button class="btn">BOOK NOW</button>
+      </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <h2 class="section__title">Our Services</h2>
+
+      <div class="services__grid">
+        <div class="service__card">
+          <i class="ri-heart-pulse-line"></i>
+          <h3>Health Yoga</h3>
+          <p>Improve immunity and body balance.</p>
+        </div>
+
+        <div class="service__card">
+          <i class="ri-mental-health-line"></i>
+          <h3>Meditation</h3>
+          <p>Reduce stress and increase focus.</p>
+        </div>
+
+        <div class="service__card">
+          <i class="ri-run-line"></i>
+          <h3>Fitness Yoga</h3>
+          <p>Build strength and flexibility.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <h2 class="section__title">Contact Us</h2>
+
+      <form class="contact__form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Yoga Club. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+  </body>
+</html>
